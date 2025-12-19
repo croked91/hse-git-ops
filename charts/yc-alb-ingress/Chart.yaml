@@ -1,0 +1,5 @@
+apiVersion: v2
+name: yc-alb-ingress
+description: Yandex ALB Ingress Controller
+version: 0.1.0
+# Updated Fri Dec 19 19:42:35 MSK 2025

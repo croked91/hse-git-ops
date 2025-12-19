@@ -1,0 +1,6 @@
+spec:
+  source:
+    repoURL: https://yc-cources-charliewax.gitlab.yandexcloud.net/yc-cources-charliewax/infra.git
+    targetRevision: HEAD
+  destination:
+    server: https://kubernetes.default.svc

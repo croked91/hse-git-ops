@@ -1,0 +1,17 @@
+applications:
+  apps:
+    namespace: argocd
+    project: default
+    sources:
+      - repoURL: https://yc-cources-charliewax.gitlab.yandexcloud.net/yc-cources-charliewax/infra.git
+        path: charts/apps
+        helm:
+          valueFiles:
+            - values.yaml
+    destination:
+      server: https://kubernetes.default.svc
+      namespace: argocd
+    syncPolicy:
+      automated:
+        prune: false
+        selfHeal: true
