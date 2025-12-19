@@ -1,7 +1,7 @@
 configs:
   repositories:
     infra:
-      password: glpat-GYsZ2uZA2E6cUW6cqeVT
+      password: токен
       project: default
       type: git
       url: https://yc-cources-charliewax.gitlab.yandexcloud.net/yc-cources-charliewax/infra.git
